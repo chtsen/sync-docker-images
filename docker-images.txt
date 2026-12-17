@@ -1,6 +1,1 @@
-chtsen/yozo-jdk:jdk17-4.20-261217-uuid-sp-redis
-chtsen/yozo-jdk:jdk17-4.20-261217-uuid
 chtsen/yozo-jdk:jdk17-4.20-261217-uuid-dz
-chtsen/yozo-jdk:jdk17-4.20-261217-uuid-sp
-chtsen/yozo-jdk:jdk17-4.20-261217-uuid-redis
-chtsen/yozo-jdk:jdk17-4.20-261217-uuid-env
